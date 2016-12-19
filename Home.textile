@@ -4,7 +4,7 @@ After some problems installing that module on Linux Mint 18 and search for solut
 
 I have decided share that for help any person searching for same solution and not found that.
 
-After you install that module tha same is not activated and not binded on NetworkManager and you have follow some steps for complete install and activate that module:
+After you install that module the same is not activated and not binded on NetworkManager and you have follow some steps for complete install and activate that module:
 
 1) Edit file sudo nano /etc/NetworkManager/NetworkManager.conf and change:
 from: 
