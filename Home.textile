@@ -38,10 +38,13 @@ PATH=/usr/local/sbin:/usr/local/bin:/sbin:/bin:/usr/sbin:/usr/bin
 sudo chown root /etc/cron.d/netscript 
 sudo chmod +x /etc/cron.d/netscript
 
-6) Restart your Linux Mint and use your usbstick in full resources.
+6) Restart your Linux Mint or Ubuntu 16.10 and use your usbstick in full resources.
 If you get more rapid use, only execute on term that command:
 sudo netscript
 
-After much time searching solutions that resolved my problem and finally using Linux Mint 18 with TPLINK T2UH AC600 with 100% bandwidth.
+After much time searching solutions that resolved my problem and finally using Linux Mint 18 and Ubuntu 16.10 with TPLINK T2UH AC600 with 100% bandwidth.
 
 I hope that that help other persons with same problem and good work for all.
+
+***** IMPORTANT *****
+Up now I do not have any problem with that driver on Linux Mint and Ubuntu 16.10 but if you need remove driver and steps only erase each file on each folder and uninstall driver for your system executing on root driver folder: sudo make uninstall.
