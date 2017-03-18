@@ -46,5 +46,8 @@ After much time searching solutions that resolved my problem and finally using L
 
 I hope that that help other persons with same problem and good work for all.
 
+***** IMAGES *******
+Below are 3 images Linux Mint 18, Ubuntu 16.10 and Metrics System for 100Mbps bandwidth test with installed driver.
+
 ***** IMPORTANT *****
 Up now I do not have any problem with that driver on Linux Mint and Ubuntu 16.10 but if you need remove driver and steps only erase each file created on that wiki on each folder and uninstall driver for your system executing on root driver folder: sudo make uninstall.
