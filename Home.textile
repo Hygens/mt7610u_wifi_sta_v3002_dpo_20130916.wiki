@@ -1,6 +1,6 @@
 Installing UsbStick Adapter TPLINK T2UH AC600 on:
 Linux Mint 18(Kernel 4.4.0-43-generic) or 
-Ubuntu 16.10(Kernel 4.8.0-41-generic) (Verify instructions here http://askubuntu.com/questions/865102/tp-link-t2u-ac600-usb-wlan-adapter-driver-on-ubuntu-16-10, before process with wiki)
+Ubuntu 16.10(Kernel 4.8.0-41-generic) (Verify instructions here http://askubuntu.com/questions/865102/tp-link-t2u-ac600-usb-wlan-adapter-driver-on-ubuntu-16-10, before proceed with wiki instructions)
 
 After some problems installing that module on Linux Mint 18 or Ubuntu 16.10 and search for solution and not found in any local one solution I have resolved my problem with simple steps because I have observed some details and differences with Ubuntu based version install.
 
