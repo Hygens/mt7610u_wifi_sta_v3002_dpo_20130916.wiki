@@ -1,6 +1,10 @@
 Installing UsbStick Adapter TPLINK T2UH AC600 on:
 Linux Mint 18(Kernel 4.4.0-43-generic) or 
-Ubuntu 16.10(Kernel 4.8.0-41-generic) (Verify instructions here http://askubuntu.com/questions/865102/tp-link-t2u-ac600-usb-wlan-adapter-driver-on-ubuntu-16-10, before proceed with wiki instructions)
+Ubuntu 16.10(Kernel 4.8.0-41-generic) 
+############################################################################################################
+Observations for Ubuntu 16.10: 
+-Before execute all steps on wiki put (VOID*) on all errors for point reference error on various source files during compilation on Ubuntu 16.10 up you get driver totally compiled. On each error showed on terminal for compilation you get the file and line for put (VOID*) on front of erroneous expressions in code. After that the code compile normal.
+############################################################################################################
 
 After some problems installing that module on Linux Mint 18 or Ubuntu 16.10 and search for solution and not found in any local one solution I have resolved my problem with simple steps because I have observed some details and differences with Ubuntu based version install.
 
