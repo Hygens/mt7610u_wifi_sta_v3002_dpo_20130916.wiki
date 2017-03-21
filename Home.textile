@@ -3,7 +3,7 @@ Linux Mint 18(Kernel 4.4.0-43-generic) or
 Ubuntu 16.10(Kernel 4.8.0-41-generic) 
 ########################################################################
 Observations for Ubuntu 16.10: 
--Use sources on:
+-Use sources on: https://github.com/Hygens/mt7610u_ubuntu_1610.git
 ########################################################################
 
 After some problems installing that module on Linux Mint 18 or Ubuntu 16.10 and search for solution and not found in any local one solution I have resolved my problem with simple steps because I have observed some details and differences with Ubuntu based version install.
