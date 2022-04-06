@@ -21,7 +21,7 @@ to:
 [ifupdown] 
 managed=true
 
-2) Create one script with any name that you like. I have create that on /usr/local/bin/netscript and put on that script:
+2) Create one script with any name that you like. I have created that on /usr/local/bin/netscript and put on that script:
 #!/bin/sh 
 modprobe mt7650u_sta 
 ifconfig ra0 up 
