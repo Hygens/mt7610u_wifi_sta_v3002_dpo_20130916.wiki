@@ -27,7 +27,7 @@ modprobe mt7650u_sta
 ifconfig ra0 up 
 service NetworkManager restart
 
-3) Save script and change owner and permitions:
+3) Save script and change owner and permissions:
 sudo chown root /usr/local/bin/netscript 
 sudo chmod +x /usr/local/bin/netscript
 
@@ -38,7 +38,7 @@ PATH=/usr/local/sbin:/usr/local/bin:/sbin:/bin:/usr/sbin:/usr/bin
 
 @reboot root netscript
 
-5) Save script and change owner and permitions:
+5) Save script and change owner and permissions:
 sudo chown root /etc/cron.d/netscript 
 sudo chmod +x /etc/cron.d/netscript
 
