@@ -6,7 +6,7 @@ Observations for Ubuntu 16.10:
 -Use sources on: https://github.com/Hygens/mt7610u_ubuntu_1610.git
 ########################################################################
 
-After some problems installing that module on Linux Mint 18 or Ubuntu 16.10 and search for solution and not found in any local one solution I have resolved my problem with simple steps because I have observed some details and differences with Ubuntu based version install.
+After some problems installing that module on Linux Mint 18 or Ubuntu 16.10 and search for solution and not found in any place one solution I have resolved my problem with simple steps because I have observed some details and differences with Ubuntu based version install.
 
 I have decided share that for help any person searching for same solution and not found that.
 
